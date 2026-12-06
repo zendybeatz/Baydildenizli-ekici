@@ -167,7 +167,7 @@ header{background:rgba(11,27,51,.9)}header.sc{border-color:rgba(255,255,255,.1)}
 .nl{color:#AEBBD0}.nl a:hover{color:#fff}
 .hero,.ph2{background:var(--ink);color:#fff}
 .hero p.lead,.ph2 p.lead{color:#AEBBD0}
-.hero em,.ph2 em,.dist em,.band em{color:#8FA3C4}
+.hero em,.ph2 em,.dist em,.band em{color:#FF6B00}
 .pill{background:var(--navy2);border-color:rgba(255,255,255,.12);color:#fff}
 .mini div span{color:var(--steel)}
 .b3{border-color:rgba(255,255,255,.35);color:#fff}.b3:hover{background:#fff;color:var(--ink)}
