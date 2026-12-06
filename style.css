@@ -221,3 +221,5 @@ summary:after{color:var(--steel)}
 @media(max-width:960px){.g4c{grid-template-columns:1fr 1fr}.band{grid-template-columns:1fr;padding:28px 22px}}
 
 @media(max-width:960px){.nv .btn{display:inline-flex!important;padding:11px 16px;font-size:14px;gap:8px}.nv .btn svg{width:16px;height:16px}.nv{gap:12px}}
+
+.lg img{height:74px!important}.nv{height:94px!important}footer img{height:96px}@media(max-width:960px){.lg img{height:60px!important}.nv{height:80px!important}}
